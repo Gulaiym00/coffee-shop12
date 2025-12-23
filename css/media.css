@@ -1,0 +1,53 @@
+@media (max-width: 768px) {
+  #page-checkout {
+    .page-checkout {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+  }
+}
+@media (max-width: 640px) {
+  #page-checkout {
+    .page-checkout {
+      .page-total {
+        width: 96%;
+        height: 100%;
+      }
+    }
+  }
+}
+@media (max-width: 475px) {
+  #page-checkout {
+    .page-checkout {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+    .pi-card {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      input {
+        width: 100%;
+      }
+      .full-name-card {
+        display: flex;
+        gap: 5px;
+      }
+      .location-card {
+        display: flex;
+        gap: 5px;
+      }
+      .page-payments {
+        .code-card {
+          display: flex;
+          gap: 5px;
+        }
+        .completeBtn {
+          width: 99%;
+        }
+      }
+    }
+  }
+}

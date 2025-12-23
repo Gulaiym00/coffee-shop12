@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="container">
+        <div class="header">
+          <img class="logo" src="./img/logo1.png" alt="" />
+        </div>
+      </div>
+    </header>
+    <section id="page-checkout">
+      <div class="container">
+        <div class="page-checkout">
+          <div class="pi-card">
+            <h3>PERSONAL INFORMATION</h3>
+            <div class="full-name-card">
+              <input type="text" placeholder="First name" />
+              <input type="text" placeholder="Last name" />
+            </div>
+            <input class="gl-input" type="email" placeholder="Address" />
+            <div class="location-card">
+              <input value="Kyrgyzstan" type="text" placeholder="county" />
+              <input value="720005" type="number" placeholder="Postal Code" />
+            </div>
+            <input
+              value="996"
+              class="gl-input"
+              type="number"
+              placeholder="Phone number"
+            />
+            <div class="page-payments">
+              <h3>PAYMENT DETALIS</h3>
+              <input class="num-card" type="number" placeholder="Номер карты" />
+              <div class="code-card">
+                <input type="text" id="expiry" placeholder="MM/YY" />
+                <input type="password" id="cvv" placeholder="CVV" />
+              </div>
+              <button class="completeBtn">
+                <span><ion-icon name="bag-handle-outline"></ion-icon></span
+                >Complete Purchase
+              </button>
+              <button class="backBtn">
+                <a href="./orders.html">Back to page</a>
+              </button>
+            </div>
+          </div>
+          <div class="page-total">
+            <h4>YOUR ORDER</h4>
+            <div class="list">
+              <div class="title-card">
+                <h5>apple watch</h5>
+                <h5>$580</h5>
+              </div>
+              <div class="title-card">
+                <h5>apple watch</h5>
+                <h5>$580</h5>
+              </div>
+            </div>
+            <div class="line"></div>
+            <div class="total-p">
+              <h5>Total purcheses</h5>
+              <h5 class="p">$960</h5>
+            </div>
+            <div class="tax">
+              <h5>Estimated tax</h5>
+              <h5 class="t">$960</h5>
+            </div>
+            <div class="line"></div>
+
+            <div class="total">
+              <h5>Total</h5>
+              <h5 class="t">$600</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="js/checkout.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

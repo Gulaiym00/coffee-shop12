@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="container">
+        <div class="header">
+          <img class="logo" src="./img/logo1.png" alt="" />
+          <nav>
+            <a href="#">Home</a>
+            <a href="./admin.html">Admin</a>
+            <a href="./orders.html">Orders</a>
+            <span class="order-length">0</span>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <section id="home">
+      <div class="container">
+        <div class="home">
+          <h1>HOME</h1>
+          <div class="list">
+            <div class="card">
+              <div class="tools">
+                <span><ion-icon name="trash-outline"></ion-icon></span>
+                <span><ion-icon name="create-outline"></ion-icon></span>
+              </div>
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiPe_a6tU5ckjz7T8L78xZk_4c8k_lFNp-gg&s"
+                alt=""
+              />
+              <div class="title">
+                <div class="info">
+                  <h2>Shawarma</h2>
+                  <h2>$50.00</h2>
+                </div>
+                <button>to order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bg">
+      <div class="modal-window">
+        <h2>Edit form</h2>
+        <input class="name" type="text" placeholder="edit name" />
+        <input class="image" type="text" placeholder="edit image" />
+        <input class="price" type="text" placeholder="edit price" />
+        <div class="btns">
+          <button>Save</button>
+          <button class="close-modal">Close</button>
+        </div>
+      </div>
+    </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="./js/home.js"></script>
+  </body>
+</html>
